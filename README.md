@@ -5,7 +5,7 @@ Follow a single packet across a network and see exactly how it changes at every 
 Generate a random network or build your own, choose a source, destination, protocol and message, then press **Send packet**. At each stop you can see what the device did and why, which bytes changed, the table row that decided it, and what an eavesdropper on the next link could read.
 
 #launch in browser
-https://debugmaster0.github.io/packet_journey/
+[Launch Packet Journey](https://debugmaster0.github.io/packet_journey/)
 
 ## Getting started
 
